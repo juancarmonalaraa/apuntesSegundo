@@ -1,12 +1,65 @@
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tailwind</title>
+    <title>Nimbo</title>
+    <link rel="icon" href="assets/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/output.css">
 </head>
-npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch
-<body>
-    
+
+<body class="text-black-600">
+    <header class="sticky top-0 z-50 ">
+        <nav class="">
+            <div class="flex justify-between items-center pt-10 pb-10">
+
+                <div class="px-30">
+                    <a href="#"><img src="assets-png/logo-modo-claro.png" alt="Biciclo" class="h-7"></a>
+                </div>
+                <div class=" flex items-center gap-15">
+                    <a href="#funciones" class="font-bold hover:text-purple-500">Funciones</a>
+                    <a href="#precios" class="font-bold hover:text-purple-500">Precios</a>
+                    <a href="#empezar" class="font-bold hover:text-purple-500">Empezar</a>
+                    <a href="#prueba-gratis"
+                        class="font-bold inline-flex items-center justify-center bg-purple-700 text-white px-6 py-3 rounded-4xl">Prueba
+                        gratis</a>
+                </div>
+                <div class="px-30">
+                    <a href="#"><img src="assets-png/icono-luna.png" alt="Biciclo" class="h-7"></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="flex items-center justify-center pt-20 pb-20 gap-50 bg-[#f5f3ff] ">
+
+            <div class="flex flex-col gap-7 max-w-150">
+                <h1 class="text-7xl">Tu equipo, por fin en la misma página</h1>
+                <p class="text-2xl">Nimbo reúne tareas, fechas y responsables en tableros claros. Menos reuniones, más
+                    trabajos hecho.</p>
+                <div class="flex gap-4">
+                    <button
+                        class="font-bold inline-flex items-center justify-center bg-purple-700 text-white px-6 py-3 rounded-2xl">Empieza
+                        gratis</button>
+                    <button
+                        class="font-bold inline-flex items-center justify-center bg-white text-black px-6 py-3 rounded-2xl">Ver funciones</button>
+                </div>
+
+                <span class="text-gray-500">Sin tarjeta de crédito. Cancela cuando quieras</span>
+            </div>
+            <div class="max-w-150">
+                <img src="assets-png/hero-modo-claro.png" alt="">
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="S">
+
+    </footer>
 </body>
+
 </html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repaso</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+    <header class="flex justify-around items-center px-10 py-6 border-b border-gray-200 dark:border-slate-800">
+        <a href="#" class="text-xl font-bold text-violet-700 dark:text-violet-400">MiLogo</a>
+
+        <nav class="hidden md:flex space-x-6  items-center">
+            <a href="#" class="hover:text-violet-700 dark:hover:text-violet-400">Elemento</a>
+            <a href="#" class="hover:text-violet-700 dark:hover:text-violet-400">Elemento</a>
+            <a href="#" class="hover:text-violet-700 dark:hover:text-violet-400">Elemento</a>
+            <a href="#" class="bg-violet-700 hover:bg-violet-800 text-white px-6 py-3 rounded-full">
+                Boton posible
+            </a>
+        </nav>
+
+        <button id="btn-tema" type="button"
+            class="border border-gray-300 dark:border-slate-700 rounded-full p-2 cursor-pointer hover:bg-gray-200 dark:hover:bg-slate-800">
+            <img src="img/icono-luna.png" alt="Activar tema oscuro" class="h-8 w-8">
+            <img src="img/icono-sol.png" alt="Activar tema claro" class="h-8 w-8 hidden">
+        </button>
+        
+    </header>
+</head>
+
+<body class="bg-gray-50 text-gray-900 dark:bg-slate-950 dark:text-gray-100 transition-colors duration-300">
+
+    <div class="flex flex-col md:flex-row gap-8 justify-center p-6 flex-wrap">
+        <div class="flex-1 p-5 rounded-2xl bg-amber-400 text-white font-semibold shadow-md dark:bg-amber-50 dark:text-black">
+            Caja1 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Earum, ipsa! Excepturi maiores libero ullam
+            eius. Quas quisquam incidunt nesciunt ad nam, praesentium fugiat expedita animi voluptatem accusamus in,
+            dolorum nihil blanditiis repellat necessitatibus corrupti esse doloremque recusandae enim consequatur quo
+            fugit. Nam perspiciatis cum nobis dolores similique at beatae quia!
+        </div>
+        <div class="flex-1 p-5 rounded-2xl bg-blue-600 text-white font-semibold shadow-md dark:bg-amber-50 dark:text-black">
+            Caja2 Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia fugit vero itaque, quia ipsam
+            facilis ratione. Quidem id, commodi, nam, iste provident magnam modi asperiores labore alias vel amet
+            assumenda vitae sed deleniti ut veniam at delectus consequatur maiores? Recusandae expedita ab voluptas quia
+            cupiditate magnam, impedit velit assumenda beatae?
+        </div>
+        <div class="flex-1 p-5 rounded-2xl bg-emerald-600 text-white font-semibold shadow-md dark:bg-amber-50 dark:text-black">
+            Caja3 Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa ex tenetur laudantium quasi nesciunt
+            aspernatur praesentium sit quisquam reprehenderit ipsum repellendus nemo omnis ea officiis dolor est,
+            eveniet obcaecati natus perspiciatis? Rerum dignissimos dolorum tempora ab laboriosam veritatis perferendis
+            cumque, debitis quo neque, animi esse sunt nulla ratione laudantium ipsum!
+        </div>
+        
+    </div>
+
+
+
+
+    <script>
+        const luna = document.querySelector("button img:first-child");
+        const sol = document.querySelector("button img:last-child");
+        const boton = document.querySelector("button");
+        boton.addEventListener("click", () => {
+            document.documentElement.classList.toggle("dark");
+            sol.classList.toggle("hidden");
+            luna.classList.toggle("hidden");
+        });
+    </script>
+</body>
+
+</html>
