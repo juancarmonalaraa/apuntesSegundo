@@ -66,8 +66,8 @@ try {
     <?php foreach ($equipos as $equipo): ?>
         <tr>
             <td><?= htmlspecialchars($equipo['nombre']) ?></td>
-            <td><?= (int) $equipo['unidades'] ?></td>
-            <td><?= (int) $equipo['disponibles'] ?></td>
+            <td><?= htmlspecialchars($equipo['categoria']) ?></td>
+            <td><?= (int) $equipo['precio'] ?></td>
         </tr>
     <?php endforeach; ?>
 </table>
