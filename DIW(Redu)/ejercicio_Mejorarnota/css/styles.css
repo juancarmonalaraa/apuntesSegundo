@@ -1,0 +1,421 @@
+:root {
+  --negro: #141414;
+  --amarillo: #ffd60a;
+  --coral: #ff6b4a;
+  --lila: #b9a4ff;
+  --blanco: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Space Grotesk", sans-serif;
+  color: var(--negro);
+  background-color: var(--blanco);
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+.logo {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/*  BOTONES  */
+.boton {
+  display: inline-block;
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  border: 2px solid var(--negro);
+  cursor: pointer;
+}
+
+.boton-oscuro {
+  background-color: var(--negro);
+  color: var(--blanco);
+  box-shadow: 6px 6px 0 var(--negro);
+}
+
+.boton-claro {
+  background-color: var(--blanco);
+  color: var(--negro);
+  box-shadow: 6px 6px 0 var(--negro);
+}
+
+/*  HEADER  */
+.cabecera {
+  background-color: var(--blanco);
+  border-bottom: 2px solid var(--negro);
+}
+
+.cabecera-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.logo {
+  font-size: 28px;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.menu {
+  display: flex;
+  gap: 28px;
+}
+
+.menu a {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.boton-socios {
+  padding: 10px 24px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid var(--negro);
+}
+
+/*  HERO  */
+.hero {
+  background-color: var(--amarillo);
+  padding: 70px 0 80px;
+}
+
+.hero-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-texto {
+  max-width: 480px;
+}
+
+.etiqueta {
+  display: inline-block;
+  background-color: var(--negro);
+  color: var(--blanco);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 120px;
+  line-height: 0.95;
+  margin-bottom: 24px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 380px;
+  margin-bottom: 28px;
+}
+
+.hero-imagen img {
+  width: 420px;
+  border: 2px solid var(--negro);
+  box-shadow: 8px 8px 0 var(--negro);
+}
+
+/*  BANDA  */
+.banda {
+  background-color: var(--negro);
+  color: var(--blanco);
+  padding: 14px 0;
+}
+
+.banda-lista {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.banda-lista li {
+  font-family: "Anton", sans-serif;
+  font-size: 28px;
+  text-transform: uppercase;
+}
+
+.banda-lista li + li::before {
+  content: "•";
+  margin-right: 45px;
+}
+
+/* colores repetidos */
+.amarillo {
+  background-color: var(--amarillo);
+}
+
+.coral {
+  background-color: var(--coral);
+}
+
+.lila {
+  background-color: var(--lila);
+}
+
+.blanco {
+  background-color: var(--blanco);
+}
+
+/*  CLASES  */
+.clases {
+  padding: 70px 0 60px;
+}
+
+.clases h2,
+.horario h2,
+.cuotas h2 {
+  font-size: 48px;
+  line-height: 1;
+  margin-bottom: 32px;
+}
+
+.clases-lista {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  min-height: 230px;
+  padding: 16px;
+  border: 2px solid var(--negro);
+  box-shadow: 5px 5px 0 var(--negro);
+}
+
+.numero {
+  font-family: "Anton", sans-serif;
+  font-size: 46px;
+  line-height: 1;
+  margin-bottom: auto;
+}
+
+.tarjeta h3 {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.tarjeta p {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.tarjeta small {
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+/*  HORARIO  */
+.horario {
+  background-color: var(--lila);
+  border-top: 2px solid var(--negro);
+  border-bottom: 2px solid var(--negro);
+  padding: 50px 0 60px;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--blanco);
+  box-shadow: 6px 6px 0 var(--negro);
+}
+
+.tabla th,
+.tabla td {
+  border: 2px solid var(--negro);
+  padding: 11px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.tabla thead th {
+  background-color: var(--negro);
+  color: var(--blanco);
+}
+
+.tabla tbody th {
+  font-weight: 700;
+  background-color: var(--blanco);
+}
+
+/*  CUOTAS  */
+.cuotas {
+  padding: 70px 0 85px;
+}
+
+.cuotas-lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.cuota {
+  background-color: var(--blanco);
+  border: 2px solid var(--negro);
+  box-shadow: 6px 6px 0 var(--negro);
+  padding: 24px;
+}
+
+.cuota.destacada {
+  background-color: var(--amarillo);
+}
+
+.cuota h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.precio {
+  font-family: "Anton", sans-serif;
+  font-size: 64px;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.precio span {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 13px;
+  margin-left: 6px;
+}
+
+.cuota ul {
+  border-top: 2px solid var(--negro);
+  margin-bottom: 28px;
+}
+
+.cuota li {
+  padding: 8px 0;
+  font-size: 13px;
+}
+
+.cuota li:not(:last-child) {
+  border-bottom: 2px solid var(--negro);
+}
+
+.cuota .boton {
+  display: block;
+  width: 100%;
+}
+
+/*  ZONA SOCIOS  */
+.socios {
+  background-color: var(--coral);
+  border-top: 2px solid var(--negro);
+  padding: 65px 0;
+}
+
+.socios-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.socios-texto {
+  max-width: 420px;
+}
+
+.socios h2 {
+  font-size: 46px;
+  line-height: 1.05;
+  margin-bottom: 14px;
+}
+
+.socios-texto p {
+  font-size: 14px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  width: 360px;
+  padding: 20px;
+  background-color: var(--blanco);
+  border: 2px solid var(--negro);
+  box-shadow: 6px 6px 0 var(--negro);
+}
+
+.formulario label {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.formulario input {
+  font-family: inherit;
+  font-size: 13px;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 2px solid var(--negro);
+}
+
+.formulario .boton {
+  box-shadow: none;
+  font-family: inherit;
+}
+
+.enlace-prueba {
+  margin-top: 16px;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/*  FOOTER  */
+.pie {
+  background-color: var(--negro);
+  color: var(--blanco);
+  padding: 32px 0;
+}
+
+.pie-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pie p {
+  font-size: 12px;
+}

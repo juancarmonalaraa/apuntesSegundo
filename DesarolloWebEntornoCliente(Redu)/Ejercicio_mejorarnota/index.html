@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gymastica · Entrena con método</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 text-gray-900 dark:bg-gray-950 dark:text-gray-100">
+
+    <!--  1. HEADER  -->
+    <header
+        class="flex justify-around items-center px-6 py-4 border-b border-gray-300 dark:border-gray-800 bg-white dark:bg-gray-900">
+        <a href="#" class="text-xl font-bold text-gray-900 dark:text-white">gymastica</a>
+
+        <nav class="hidden md:flex gap-6 items-center">
+            <a href="#metodo"
+                class="text-sm font-medium text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white">Método</a>
+            <a href="#espacio"
+                class="text-sm font-medium text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white">Tu
+                espacio</a>
+            <a href="#opiniones"
+                class="text-sm font-medium text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white">Opiniones</a>
+            <a href="#primera-clase"
+                class="text-sm font-medium text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white">Primera
+                clase</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+            <a href="#"
+                class="text-sm font-medium px-4 py-2 rounded-lg text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800">Acceder</a>
+            <a href="#primera-clase"
+                class="text-sm font-semibold px-5 py-3 rounded-lg bg-blue-600 text-white hover:bg-blue-700 dark:bg-lime-400 dark:text-gray-950 dark:hover:bg-lime-300">Reserva
+                tu clase gratis →</a>
+
+    
+            <button id="btn-tema" type="button"
+                class="border border-gray-300 dark:border-gray-700 rounded-full p-2 cursor-pointer hover:bg-gray-200 dark:hover:bg-gray-800">
+                <span>🌙</span>
+                <span class="hidden">☀️</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!--  2. HERO Y MÉTRICAS  -->
+        <section id="inicio" class="px-6 py-12 max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-10">
+                <div class="flex flex-col gap-4 max-w-xl">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gray-600 dark:text-gray-400">GIMNASIO
+                        EN [TU CIUDAD] · GRUPOS REDUCIDOS</span>
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">Entrena con método. Mide cada avance.
+                    </h1>
+                    <p class="text-base md:text-lg text-gray-600 dark:text-gray-400">Fuerza, resistencia y movilidad
+                        guiadas por entrenadores, con un espacio privado donde ves lo que haces y cuánto progresas.</p>
+                    <div class="pt-2">
+                        <a href="#primera-clase"
+                            class="inline-block font-semibold px-6 py-3 rounded-lg bg-blue-600 text-white hover:bg-blue-700 dark:bg-lime-400 dark:text-gray-950 dark:hover:bg-lime-300">Reserva
+                            tu clase gratis →</a>
+                    </div>
+                    <ul class="flex flex-wrap gap-6 pt-2 text-sm text-gray-600 dark:text-gray-400">
+                        <li>50 minutos con entrenador</li>
+                        <li>Sin tarjeta</li>
+                        <li>Cancela cuando quieras</li>
+                    </ul>
+                </div>
+
+                <div class="w-full md:w-1/2">
+                    <img src="img/hero.png" alt="Entrenamiento en grupo reducido en Gymastica"
+                        class="w-full rounded-2xl border border-gray-300 dark:border-gray-800">
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mt-12">
+                <div class="p-6 rounded-xl bg-white dark:bg-gray-900 border border-gray-300 dark:border-gray-800">
+                    <span class="text-xl">☆</span>
+                    <strong class="block text-2xl font-bold mt-2">[0,0]/5</strong>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Valoración media en [fuente de reseñas]</p>
+                </div>
+
+                <div class="p-6 rounded-xl bg-white dark:bg-gray-900 border border-gray-300 dark:border-gray-800">
+                    <span class="text-xl">👥</span>
+                    <span class="block text-2xl font-bold">[000]</span>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Personas entrenando cada semana</p>
+                </div>
+
+                <div class="p-6 rounded-xl bg-white dark:bg-gray-900 border border-gray-300 dark:border-gray-800">
+                    <span class="text-xl">📅</span>
+                    <span class="block text-2xl font-bold">[00]</span>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Clases semanales en horario de mañana y
+                        tarde</p>
+                </div>
+
+                <div class="p-6 rounded-xl bg-white dark:bg-gray-900 border border-gray-300 dark:border-gray-800">
+                    <span class="text-xl">📍</span>
+                    <span class="block text-2xl font-bold">[0]</span>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Años en el barrio</p>
+                </div>
+            </div>
+        </section>
+        <!-- 3. EL MÉTODO  -->
+    <section id="metodo" class="py-16 px-6 max-w-6xl mx-auto">
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase text-gray-500 dark:text-gray-400">EL MÉTODO</span>
+        <h2 class="text-3xl md:text-4xl font-extrabold mt-1">Tres pilares. Un plan que puedes seguir.</h2>
+      </div>
+
+      <div class="flex flex-col md:flex-row gap-6">
+        <article class="flex-1 flex flex-col gap-3">
+          <img src="img/pesas.png" alt="Ilustración de pesas para Fuerza" class="w-full h-44 object-cover rounded-xl">
+          <div class="flex items-center gap-2 pt-1">
+            <span class="text-sm font-bold text-blue-600 dark:text-lime-400">01</span>
+            <h3 class="text-lg font-bold">Fuerza</h3>
+          </div>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Sentadilla, empuje y tracción con cargas que suben contigo. Tu entrenador corrige la técnica en cada serie.</p>
+          <p class="text-xs font-medium text-gray-500 dark:text-gray-400 border-t border-gray-300 dark:border-gray-800 pt-3 mt-auto">Progresión por bloques de 6 semanas</p>
+        </article>
+
+        <article class="flex-1 flex flex-col gap-3">
+          <img src="img/reloj.png" alt="Ilustración de cronómetro y barras para Resistencia" class="w-full h-44 object-cover rounded-xl">
+          <div class="flex items-center gap-2 pt-1">
+            <span class="text-sm font-bold text-blue-600 dark:text-lime-400">02</span>
+            <h3 class="text-lg font-bold">Resistencia</h3>
+          </div>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Intervalos cortos en remo, bici y carrera. Trabajas al ritmo que marca tu nivel, no el del de al lado.</p>
+          <p class="text-xs font-medium text-gray-500 dark:text-gray-400 border-t border-gray-300 dark:border-gray-800 pt-3 mt-auto">Esfuerzo ajustado a cada persona</p>
+        </article>
+
+        <article class="flex-1 flex flex-col gap-3">
+          <img src="img/anillos.png" alt="Ilustración de anillas para Movilidad" class="w-full h-44 object-cover rounded-xl">
+          <div class="flex items-center gap-2 pt-1">
+            <span class="text-sm font-bold text-blue-600 dark:text-lime-400">03</span>
+            <h3 class="text-lg font-bold">Movilidad</h3>
+          </div>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Caderas, hombros y espalda para moverte sin molestias y entrenar más semanas seguidas.</p>
+          <p class="text-xs font-medium text-gray-500 dark:text-gray-400 border-t border-gray-300 dark:border-gray-800 pt-3 mt-auto">15 minutos incluidos en cada sesión</p>
+        </article>
+      </div>
+    </section>
+        <!--  4. TU ESPACIO PRIVADO  -->
+        <section id="espacio" class="py-16 px-6 max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row gap-10 items-center justify-center">
+        <div class="flex-1 flex flex-col gap-4">
+          <span class="text-sm font-bold text-blue-600 dark:text-lime-400">TU ESPACIO PRIVADO</span>
+          <h2 class="text-3xl font-extrabold">Lo que entrenas, queda anotado.</h2>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Al hacerte socio activas tu cuenta. Entras con tu correo y contraseña, y solo tú y tu entrenador veis tus datos.</p>
+
+          <ul class="flex flex-col gap-4 pt-2">
+            <li>
+              <h3 class="font-bold">Cada sesión, registrada</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-400">Asistencia, cargas y tiempo activo en un solo sitio.</p>
+            </li>
+            <li>
+              <h3 class="font-bold">Tu progreso, de un vistazo</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-400">Compara semanas y ve qué marcas has mejorado.</p>
+            </li>
+            <li>
+              <h3 class="font-bold">Reservas sin llamadas</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-400">Elige hora, cambia o cancela desde el móvil.</p>
+            </li>
+          </ul>
+
+          <div class="pt-3">
+            <a href="#primera-clase" class="inline-block bg-blue-600 dark:bg-lime-400 text-white dark:text-gray-950 font-semibold px-6 py-3 rounded-xl">Reserva tu clase gratis →</a>
+          </div>
+        </div>
+
+        <div class="flex-1 w-full">
+          <img src="img/tusemana.png" alt="Tu semana en el espacio privado de Gymastica" class="w-full rounded-xl border border-gray-300 dark:border-gray-800">
+        </div>
+      </div>
+    </section>
+        <!--  5. OPINIONES DE SOCIOS  -->
+        <section id="opiniones" class="py-16 px-6 max-w-6xl mx-auto">
+      <div class="mb-8">
+        <span class="text-sm font-bold text-blue-600 dark:text-lime-400">OPINIONES DE SOCIOS</span>
+        <h2 class="text-3xl font-extrabold mt-1">Gente que ya no entrena a ciegas.</h2>
+      </div>
+
+      <div class="flex flex-col md:flex-row gap-6">
+        <article class="flex-1 p-6 rounded-xl border border-gray-300 dark:border-gray-800 bg-white dark:bg-gray-900 flex flex-col justify-between gap-6">
+          <blockquote class="text-sm text-gray-600 dark:text-gray-400">«[Opinión real sobre cómo fue empezar desde cero]»</blockquote>
+          <div class="flex items-center gap-3">
+            <span class="bg-gray-200 dark:bg-gray-800 rounded-full px-3 py-2 text-xs font-bold">Foto</span>
+            <div>
+              <strong class="block text-sm font-bold">[Nombre y apellido]</strong>
+              <span class="text-xs text-gray-500 dark:text-gray-400">Entrena desde [mes y año]</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="flex-1 p-6 rounded-xl border border-gray-300 dark:border-gray-800 bg-white dark:bg-gray-900 flex flex-col justify-between gap-6">
+          <blockquote class="text-sm text-gray-600 dark:text-gray-400">«[Opinión real sobre la atención de los entrenadores]»</blockquote>
+          <div class="flex items-center gap-3">
+            <span class="bg-gray-200 dark:bg-gray-800 rounded-full px-3 py-2 text-xs font-bold">Foto</span>
+            <div>
+              <strong class="block text-sm font-bold">[Nombre y apellido]</strong>
+              <span class="text-xs text-gray-500 dark:text-gray-400">Entrena desde [mes y año]</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="flex-1 p-6 rounded-xl border border-gray-300 dark:border-gray-800 bg-white dark:bg-gray-900 flex flex-col justify-between gap-6">
+          <blockquote class="text-sm text-gray-600 dark:text-gray-400">«[Opinión real sobre seguir su progreso en la app]»</blockquote>
+          <div class="flex items-center gap-3">
+            <span class="bg-gray-200 dark:bg-gray-800 rounded-full px-3 py-2 text-xs font-bold">Foto</span>
+            <div>
+              <strong class="block text-sm font-bold">[Nombre y apellido]</strong>
+              <span class="text-xs text-gray-500 dark:text-gray-400">Entrena desde [mes y año]</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+        <!-- 6. PRIMERA CLASE  -->
+        <section id="primera-clase" class="pt-16">
+      <div class="max-w-6xl mx-auto px-6 pb-16">
+        <h2 class="text-3xl md:text-4xl font-extrabold mb-8">Así es tu primera clase</h2>
+
+        <div class="flex flex-col md:flex-row gap-8">
+          <div class="flex-1 border-t border-gray-300 dark:border-gray-700 pt-4 flex flex-col gap-2">
+            <span class="text-lg">📅</span>
+            <span class="text-xs font-bold text-blue-600 dark:text-lime-400">ANTES</span>
+            <h3 class="font-bold text-lg">Eliges día y hora</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-400">Reservas en menos de un minuto. Trae ropa cómoda, toalla y agua.</p>
+          </div>
+
+          <div class="flex-1 border-t border-gray-300 dark:border-gray-700 pt-4 flex flex-col gap-2">
+            <span class="text-lg">🏋️</span>
+            <span class="text-xs font-bold text-blue-600 dark:text-lime-400">DURANTE</span>
+            <h3 class="font-bold text-lg">Entrenas acompañado</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-400">Valoramos cómo te mueves y adaptamos cada ejercicio a tu punto de partida.</p>
+          </div>
+
+          <div class="flex-1 border-t border-gray-300 dark:border-gray-700 pt-4 flex flex-col gap-2">
+            <span class="text-lg">💬</span>
+            <span class="text-xs font-bold text-blue-600 dark:text-lime-400">DESPUÉS</span>
+            <h3 class="font-bold text-lg">Decides con calma</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-400">Te explicamos el plan y las cuotas, desde [00] € al mes. Sin presión.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-blue-600 dark:bg-blue-900 py-16 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
+          <div class="flex-1 flex flex-col gap-3 text-white">
+            <h3 class="text-3xl md:text-4xl font-extrabold">Tu primera clase corre de nuestra cuenta.</h3>
+            <p class="text-sm md:text-base text-blue-100">Ven, prueba y decide. Si no es para ti, no pasa nada.</p>
+          </div>
+
+          <div class="w-full md:w-96 bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 rounded-xl p-6 shadow-xl">
+            <form class="flex flex-col gap-4">
+              <div class="flex flex-col gap-1">
+                <label for="nombre" class="text-xs font-bold">Nombre</label>
+                <input id="nombre" type="text" placeholder="Cómo te llamas"
+                  class="border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 rounded-lg px-4 py-2 text-sm">
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <label for="correo" class="text-xs font-bold">Correo electrónico</label>
+                <input id="correo" type="email" placeholder="tucorreo@ejemplo.com"
+                  class="border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 rounded-lg px-4 py-2 text-sm">
+              </div>
+
+              <button type="submit"
+                class="bg-blue-600 dark:bg-lime-400 text-white dark:text-gray-950 font-semibold rounded-lg px-5 py-3 text-sm cursor-pointer">Reserva tu clase gratis →</button>
+
+              <p class="text-xs text-gray-500 dark:text-gray-400 text-center">Te escribimos para confirmar la hora. Solo usamos tus datos para gestionar la reserva.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    </main>
+
+    <!--  7. FOOTER  -->
+    <footer class="border-t border-gray-300 dark:border-gray-800 bg-white dark:bg-gray-900 py-8 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+      <div class="flex flex-col gap-2">
+        <a href="#" class="text-xl font-bold text-gray-900 dark:text-white">gymastica</a>
+        <div class="flex flex-wrap gap-4 text-xs text-gray-500 dark:text-gray-400">
+          <span>📍 [Calle y número], [ciudad]</span>
+          <span>🕒 [Horario de apertura]</span>
+        </div>
+      </div>
+
+      <nav class="flex flex-wrap gap-6 text-xs text-gray-500 dark:text-gray-400">
+        <a href="#" class="hover:text-gray-900 dark:hover:text-white underline">Aviso legal</a>
+        <a href="#" class="hover:text-gray-900 dark:hover:text-white underline">Privacidad</a>
+        <a href="#" class="hover:text-gray-900 dark:hover:text-white underline">Cookies</a>
+        <a href="#" class="hover:text-gray-900 dark:hover:text-white underline">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+    <script>
+        const botonTema = document.getElementById("btn-tema");
+        const luna = botonTema.querySelector("span:first-child");
+        const sol = botonTema.querySelector("span:last-child");
+
+        botonTema.addEventListener("click", () => {
+            document.documentElement.classList.toggle("dark");
+            sol.classList.toggle("hidden");
+            luna.classList.toggle("hidden");
+        });
+    </script>
+</body>
+
+</html>
