@@ -15,9 +15,4 @@ class TallerController extends Controller
         ];
         return view('talleres.index', ['talleres' => $talleres]);
     }
-    public function obtenerTalleres(){+
-        foreach ($talleres as $taller) {
-            # code...
-        }
-    }
 }
