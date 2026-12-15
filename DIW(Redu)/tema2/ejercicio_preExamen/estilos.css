@@ -1,0 +1,471 @@
+/* ---------- GENERAL ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --verde: #1f4030;
+  --verde-oscuro: #14301f;
+  --crema: #f6f1e8;
+  --beige: #eee6d6;
+  --dorado: #c9a55a;
+  --rojo: #a02830;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--crema);
+  color: var(--verde);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+.logo,
+.frase p {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+}
+
+.logo {
+  font-style: italic;
+  font-size: 24px;
+}
+
+.etiqueta {
+  color: var(--rojo);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.etiqueta-dorada {
+  color: var(--dorado);
+  text-align: left;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  background-color: var(--verde-oscuro);
+  color: var(--crema);
+  padding: 30px 80px 90px;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 70px;
+}
+
+.menu ul {
+  display: flex;
+  gap: 30px;
+}
+
+.menu li a {
+  font-size: 14px;
+}
+
+.hero-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-texto {
+  width: 50%;
+}
+
+.hero h1 {
+  font-size: 64px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero h1 em {
+  color: var(--dorado);
+  display: block;
+}
+
+.hero-parrafo {
+  max-width: 300px;
+  line-height: 1.6;
+  font-size: 15px;
+  margin-bottom: 30px;
+  color: #d8d4c8;
+}
+
+.boton-dorado {
+  display: inline-block;
+  background-color: var(--dorado);
+  color: var(--verde-oscuro);
+  padding: 14px 24px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* ventana con forma de arco */
+.ventana {
+  width: 340px;
+  height: 450px;
+  border: 1px solid var(--dorado);
+  border-radius: 170px 170px 0 0;
+  padding: 10px;
+}
+
+.ventana-interior {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 160px 160px 0 0;
+  background: linear-gradient(#1b3a2c, #4a7360 70%, #f6f1e8 70%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.luna {
+  position: absolute;
+  top: 50px;
+  right: 60px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #fbe8b8;
+}
+
+.arbol {
+  font-size: 160px;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+/* ---------- SECCIONES ---------- */
+.seccion {
+  padding: 90px 80px 0;
+  text-align: center;
+}
+
+.seccion h2,
+.postal h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+/* ---------- PRODUCTOS ---------- */
+.productos {
+  display: flex;
+  gap: 25px;
+  padding-bottom: 80px;
+}
+
+.producto {
+  width: 33.33%;
+}
+
+.producto-imagen {
+  background-color: var(--beige);
+  height: 210px;
+  border-radius: 130px 130px 0 0;
+  font-size: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.producto h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.producto p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.precio {
+  color: var(--rojo);
+  font-size: 13px;
+}
+
+/* ---------- FRASE ---------- */
+.frase {
+  background-color: var(--rojo);
+  color: var(--crema);
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.estrella {
+  color: var(--dorado);
+  font-size: 20px;
+}
+
+.frase p {
+  font-style: italic;
+  font-size: 28px;
+  line-height: 1.5;
+  max-width: 400px;
+  margin: 20px auto 0;
+}
+
+/* ---------- CALENDARIO ---------- */
+.calendario {
+  display: grid;
+  grid-template-columns: repeat(6, 68px);
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 90px;
+}
+
+.puerta {
+  height: 68px;
+  border: 1px solid var(--dorado);
+  border-radius: 34px 34px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+
+.puerta.pasado {
+  background-color: var(--verde);
+  border-color: var(--verde);
+  color: var(--crema);
+}
+
+.puerta.hoy {
+  background-color: var(--dorado);
+  border-color: var(--dorado);
+}
+
+.puerta.nochebuena {
+  background-color: var(--rojo);
+  border-color: var(--rojo);
+  color: var(--crema);
+}
+
+/* ---------- TALLERES ---------- */
+.talleres {
+  max-width: 540px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.talleres li {
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--beige);
+}
+
+.fecha {
+  width: 85px;
+  color: var(--rojo);
+  font-style: italic;
+  font-family: Georgia, serif;
+}
+
+.nombre {
+  flex: 1;
+  font-family: Georgia, serif;
+  font-size: 18px;
+}
+
+.hora {
+  font-size: 14px;
+}
+
+/* ---------- POSTAL ---------- */
+.postal {
+  background-color: var(--beige);
+  max-width: 540px;
+  margin: 100px auto;
+  padding: 50px 30px 60px;
+  text-align: center;
+  border-radius: 200px 200px 0 0 / 40px 40px 0 0;
+}
+
+.postal h2 {
+  margin-bottom: 8px;
+}
+
+.postal p {
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.formulario {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.formulario input {
+  width: 250px;
+  padding: 14px 18px;
+  border: 1px solid #b9b2a3;
+  border-radius: 30px;
+  background-color: var(--crema);
+  font-size: 14px;
+}
+
+.formulario button {
+  background-color: var(--verde);
+  color: var(--crema);
+  border: none;
+  padding: 14px 22px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background-color: var(--verde-oscuro);
+  color: var(--crema);
+  padding: 40px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer p {
+  font-size: 12px;
+}
+
+/* ---------- RESPONSIVE (móvil) ---------- */
+@media (max-width: 768px) {
+
+  .hero {
+    padding: 25px 20px 50px;
+    text-align: center;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 40px;
+  }
+
+  .menu ul {
+    gap: 20px;
+  }
+
+  .hero-contenido {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .hero-texto {
+    width: 100%;
+  }
+
+  .etiqueta-dorada {
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero-parrafo {
+    margin: 0 auto 25px;
+  }
+
+  .ventana {
+    width: 100%;
+    height: 380px;
+    border-radius: 190px 190px 0 0;
+  }
+
+  .ventana-interior {
+    border-radius: 180px 180px 0 0;
+  }
+
+  .seccion {
+    padding: 60px 20px 0;
+  }
+
+  .seccion h2,
+  .postal h2 {
+    font-size: 28px;
+    margin-bottom: 35px;
+  }
+
+  .productos {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .producto {
+    width: 100%;
+  }
+
+  .producto-imagen {
+    height: 240px;
+    border-radius: 150px 150px 0 0;
+  }
+
+  .frase p {
+    font-size: 20px;
+  }
+
+  .calendario {
+    grid-template-columns: repeat(4, 1fr);
+    margin-bottom: 60px;
+  }
+
+  .puerta {
+    height: 60px;
+  }
+
+  /* en móvil los talleres se apilan */
+  .talleres li {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+  }
+
+  .fecha {
+    width: auto;
+  }
+
+  .postal {
+    margin: 60px 20px;
+  }
+
+  .formulario {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .formulario input {
+    width: 100%;
+  }
+
+  .footer {
+    padding: 30px 20px;
+    gap: 15px;
+  }
+}
